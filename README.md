@@ -4,6 +4,7 @@
 
 ### made to translate different kinds of alien languages like:
 * Ariral
+* Gleeb?
 * Na'Vi (In the works)
 * Klingon (In the works)
 ---
